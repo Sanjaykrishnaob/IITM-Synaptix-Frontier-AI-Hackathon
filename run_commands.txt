@@ -1,0 +1,17 @@
+# Run commands for BDH track (PowerShell)
+
+# Medical training + baseline + plot
+cd "C:\Users\Sanjay\Desktop\IIT M hackathon\bdh"
+.\bdh_env\Scripts\python.exe train_gpu.py --domain medical --plot-path belief_evolution.png --train-baseline
+
+# Financial training + baseline + plot
+cd "C:\Users\Sanjay\Desktop\IIT M hackathon\bdh"
+.\bdh_env\Scripts\python.exe train_gpu.py --domain financial --plot-path belief_financial.png --train-baseline
+
+# Belief scores (medical)
+cd "C:\Users\Sanjay\Desktop\IIT M hackathon\bdh"
+.\bdh_env\Scripts\python.exe belief_dump.py --domain medical
+
+# Belief scores (financial)
+cd "C:\Users\Sanjay\Desktop\IIT M hackathon\bdh"
+.\bdh_env\Scripts\python.exe belief_dump.py --domain financial

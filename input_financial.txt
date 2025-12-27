@@ -1,0 +1,12 @@
+liquidity_crunch => distress
+liquidity_crunch rating_downgrade => distress
+liquidity_crunch rating_downgrade covenant_breach => distress
+liquidity_crunch rating_downgrade covenant_breach sudden_outflows => distress
+steady_cashflows => stable
+steady_cashflows solid_guidance => stable
+steady_cashflows solid_guidance refinancing_success => stable
+steady_cashflows solid_guidance refinancing_success cost_controls => stable
+capital_injection => recovery
+capital_injection debt_reschedule => recovery
+capital_injection debt_reschedule margin_improvement => recovery
+capital_injection debt_reschedule margin_improvement guidance_upgrade => recovery
